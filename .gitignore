@@ -1,0 +1,16 @@
+# Python environment and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables (keep secrets out, but .env.example will still be tracked)
+.env
+
+# MacOS hidden files
+.DS_Store
+
+# Streamlit specific
+.streamlit/

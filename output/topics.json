@@ -1,0 +1,62 @@
+{
+    "topic_0": [
+        "flight",
+        "cancel",
+        "get",
+        "flightle",
+        "book",
+        "tomorrow",
+        "seat",
+        "one",
+        "need",
+        "ticket"
+    ],
+    "topic_1": [
+        "thank",
+        "good",
+        "service",
+        "great",
+        "customer",
+        "like",
+        "love",
+        "well",
+        "make",
+        "guy"
+    ],
+    "topic_2": [
+        "flight",
+        "delay",
+        "hour",
+        "plane",
+        "gate",
+        "wait",
+        "bag",
+        "late",
+        "get",
+        "minute"
+    ],
+    "topic_3": [
+        "not",
+        "time",
+        "bad",
+        "fly",
+        "airline",
+        "customer",
+        "service",
+        "ever",
+        "pay",
+        "first"
+    ],
+    "topic_4": [
+        "not",
+        "get",
+        "call",
+        "help",
+        "please",
+        "phone",
+        "hold",
+        "service",
+        "can",
+        "customer"
+    ]
+}
